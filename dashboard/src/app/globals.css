@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cyber-dark: #0f172a;
+  --cyber-slate: #1e293b;
+  --cyber-border: #334155;
+  --cyber-success: #22c55e;
+  --cyber-danger: #ef4444;
+  --cyber-neon: #00ff88;
+}
+
+body {
+  background-color: var(--cyber-dark);
+  color: #e2e8f0;
+}
